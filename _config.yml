@@ -1,0 +1,14 @@
+title: Startup Discounts and Promo Codes 2027
+description: "Software discounts and promo codes for startups that hold now, for 2027: CRM, email, AI tools, accounting, company formation and developer tools, each with the day it was checked."
+theme: jekyll-theme-primer
+url: https://founden-bot.github.io
+baseurl: /Startup-Discounts-and-Promo-Codes-2027
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-relative-links
+relative_links:
+  enabled: true
+  collections: false
+exclude:
+  - update.py
