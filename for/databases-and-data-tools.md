@@ -26,5 +26,5 @@ description: "9 discounts on databases and data tools for startups in 2027, from
 | [Qdrant](https://startupperks.co/programs/qdrant-for-startups?utm_source=github&utm_medium=startup-discounts-list) | 20% discount on Qdrant Cloud for 12 months | Any startup | Dec 29, 2026 |
 | [ScaleGrid](https://startupperks.co/programs/scalegrid-scalegrid-startup-saver-program?utm_source=github&utm_medium=startup-discounts-list) | Up to 50% off DBaaS plans for 12 months; 50% off medium or larger BYOC plan sizes; 25% off medium or larger Dedicated Hosting plan sizes | Any startup | Dec 28, 2026 |
 | [Tinybird](https://startupperks.co/programs/tinybird-startups-program?utm_source=github&utm_medium=startup-discounts-list) | 80% off for 6 months (OSS) | Any new customer | Dec 27, 2026 |
-| [TypeDB](https://startupperks.co/programs/typedb-startup-program?utm_source=github&utm_medium=startup-discounts-list) | 50% off cloud fees, up to $10,000 | Any startup | Dec 28, 2026 |
+| [TypeDB](https://startupperks.co/programs/typedb-startup-program?utm_source=github&utm_medium=startup-discounts-list) | 50% off cloud fees, up to $10,000 | Any startup | Dec 29, 2026 |
 

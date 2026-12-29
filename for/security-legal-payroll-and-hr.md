@@ -1,11 +1,11 @@
 ---
 title: "Discounts and promo codes for security, legal, payroll and HR, 2027"
-description: "22 discounts on security, legal, payroll and HR for startups in 2027, from HOL Guard, Kinde, Wolven, NYLE and others."
+description: "23 discounts on security, legal, payroll and HR for startups in 2027, from HOL Guard, Kinde, Wolven, NYLE and others."
 ---
 
 # Discounts and promo codes for security, legal, payroll and HR, 2027
 
-**22 discounts that hold now. Updated Dec 29, 2026.**
+**23 discounts that hold now. Updated Dec 29, 2026.**
 
 [All discounts and codes](../README.md)
 
@@ -27,6 +27,7 @@ description: "22 discounts on security, legal, payroll and HR for startups in 20
 | [CorpNet](https://startupperks.co/programs/corpnet-corpnet-business-filings?utm_source=github&utm_medium=startup-discounts-list) | Free registered agent service (1st year) in the Deluxe package; 1-year free registered agent service in the Complete package | Any new customer | Dec 29, 2026 |
 | [i-Grow.co](https://startupperks.co/programs/i-grow-teams-for-startups?utm_source=github&utm_medium=startup-discounts-list) | 50% off year one | Any startup | Dec 29, 2026 |
 | [Leapsome](https://startupperks.co/programs/leapsome-leapsome-for-startups?utm_source=github&utm_medium=startup-discounts-list) | 20% off your contract + Leapsome Learning for free + 3-year price guarantee on a 1-year contract | Any startup | Dec 29, 2026 |
+| [LinkedIn](https://startupperks.co/programs/linkedin-job-posting-credit?utm_source=github&utm_medium=startup-discounts-list) | $100 off your first job post<br>Ends Feb 2, 2027 | Any new customer | Dec 29, 2026 |
 | [Nightfall AI](https://startupperks.co/programs/nightfall-ai-nightfall-for-startups?utm_source=github&utm_medium=startup-discounts-list) | 25% off | Startups referred by a partner of the program | Dec 29, 2026 |
 | [NYLE](https://startupperks.co/programs/nyle-gap-analysis-free-trial?utm_source=github&utm_medium=startup-discounts-list) | $1,000 off a FedRAMP gap analysis | Any new customer | Dec 14, 2026 |
 | [Payboy](https://startupperks.co/programs/payboy-payboy-psg-grant?utm_source=github&utm_medium=startup-discounts-list) | 50% OFF | Any registered company | Oct 1, 2026 |

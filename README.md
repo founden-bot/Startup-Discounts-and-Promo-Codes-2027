@@ -2,13 +2,13 @@
 
 What startups pay less for, right now: codes and discounts anyone starting out can use, and the lower prices software companies keep for young companies.
 
-**75 codes and discounts and 109 startup rates that hold now. Updated Dec 29, 2026.**
+**75 codes and discounts and 110 startup rates that hold now. Updated Dec 29, 2026.**
 
 [StartupPerks](https://startupperks.co/?utm_source=github&utm_medium=startup-discounts-list) reads the companies' own pages and keeps the day of each reading. This list is written again from it twice a day: an offer that ends leaves the list.
 
 A code is on the page its row links to, with the plan it works on. Most discounts are for new customers and for a set time: look at the price after it before you choose.
 
-By what you need: [Business software](for/business-software.md) (48), [Marketing, sales and CRM software](for/marketing-sales-and-crm-software.md) (45), [Developer tools](for/developer-tools.md) (26), [Security, legal, payroll and HR](for/security-legal-payroll-and-hr.md) (22), [Accounting and finance](for/accounting-and-finance.md) (14), [AI tools](for/ai-tools.md) (13), [Databases and data tools](for/databases-and-data-tools.md) (9), [Cloud and hosting](for/cloud-and-hosting.md) (5)
+By what you need: [Business software](for/business-software.md) (48), [Marketing, sales and CRM software](for/marketing-sales-and-crm-software.md) (45), [Developer tools](for/developer-tools.md) (26), [Security, legal, payroll and HR](for/security-legal-payroll-and-hr.md) (23), [Accounting and finance](for/accounting-and-finance.md) (14), [AI tools](for/ai-tools.md) (13), [Databases and data tools](for/databases-and-data-tools.md) (9), [Cloud and hosting](for/cloud-and-hosting.md) (5)
 
 ## Ending soon
 
@@ -29,11 +29,11 @@ By what you need: [Business software](for/business-software.md) (48), [Marketing
 | [Superlist](https://startupperks.co/deals/superlist?utm_source=github&utm_medium=startup-discounts-list) | 40% off yearly Basic or Super on the web or Mac | Jan 7, 2027 |
 | [LearnWorlds](https://startupperks.co/deals/learnworlds?utm_source=github&utm_medium=startup-discounts-list) | 15% off new monthly Pro Trainer and Learning Center plans for 12 months | Jan 9, 2027 |
 | [Synthesia](https://startupperks.co/deals/synthesia?utm_source=github&utm_medium=startup-discounts-list) | New and free accounts get 76% off the first month of Pro or 54% off the first year | Jan 11, 2027 |
+| [LinkedIn](https://startupperks.co/programs/linkedin-job-posting-credit?utm_source=github&utm_medium=startup-discounts-list) | $100 off your first job post | Feb 2, 2027 |
 | [ZeroBounce](https://startupperks.co/deals/zerobounce?utm_source=github&utm_medium=startup-discounts-list) | 10% off Pay-As-You-Go and ZeroBounce ONE | Mar 16, 2027 |
 | [Tripo AI](https://startupperks.co/deals/tripo?utm_source=github&utm_medium=startup-discounts-list) | 60% off Pro and MAX plans | Mar 31, 2027 |
 | [SAIHM](https://startupperks.co/programs/saihm-pro-four-months-half-price?utm_source=github&utm_medium=startup-discounts-list) | 50% off for four months | Jun 30, 2027 |
 | [Pace](https://startupperks.co/deals/pace?utm_source=github&utm_medium=startup-discounts-list) | 30% off first year ($17.49/yr) | Dec 21, 2027 |
-| [Phone.com](https://startupperks.co/deals/phone-com?utm_source=github&utm_medium=startup-discounts-list) | 50% off the first 3 months on monthly plans | Dec 31, 2027 |
 
 ## Codes, discounts and sales that hold now
 
@@ -115,7 +115,7 @@ By what you need: [Business software](for/business-software.md) (48), [Marketing
 | [ZeroBounce](https://startupperks.co/deals/zerobounce?utm_source=github&utm_medium=startup-discounts-list) | 10% off Pay-As-You-Go and ZeroBounce ONE<br>With a code: it is on the page | ZeroBounce is an email validation service. Its Freemium plan gives 100 validation credits every month at no cost. | Mar 16, 2027 | Dec 21, 2026 |
 | [Zyte API](https://startupperks.co/deals/zyte?utm_source=github&utm_medium=startup-discounts-list) | $25 extra credit<br>With a code: it is on the page | Zyte API is a web scraping API with proxies, browser rendering and anti-ban handling behind one endpoint. | Dec 31, 2026 | Dec 27, 2026 |
 
-## Startup rates that need no investor (86)
+## Startup rates that need no investor (87)
 
 | Company | You pay less | Who can get it | Checked |
 |---|---|---|---|
@@ -143,7 +143,7 @@ By what you need: [Business software](for/business-software.md) (48), [Marketing
 | [FreshBooks](https://startupperks.co/programs/freshbooks-new-customer-discount?utm_source=github&utm_medium=startup-discounts-list) | 80% off for 3 months | Any new customer | Dec 29, 2026 |
 | [Gist](https://startupperks.co/programs/gist-gist-startup-plan?utm_source=github&utm_medium=startup-discounts-list) | 93% discount off our Premium plan | Any startup | Dec 7, 2026 |
 | [Gleap](https://startupperks.co/programs/gleap-gleap-for-early-stage-startups?utm_source=github&utm_medium=startup-discounts-list) | 50% off Team or Pro for the first 12 months | Any startup | Dec 29, 2026 |
-| [GrackerAI](https://startupperks.co/programs/grackerai-grackerai-startup-program?utm_source=github&utm_medium=startup-discounts-list) | 50% off the Team plan for your first 12 months | Any startup | Dec 28, 2026 |
+| [GrackerAI](https://startupperks.co/programs/grackerai-grackerai-startup-program?utm_source=github&utm_medium=startup-discounts-list) | 50% off the Team plan for your first 12 months | Any startup | Dec 29, 2026 |
 | [Helicone](https://startupperks.co/programs/helicone-helicone-startup-discount?utm_source=github&utm_medium=startup-discounts-list) | 50% off first year | Any startup | Dec 28, 2026 |
 | [Help Scout](https://startupperks.co/programs/help-scout-for-startups?utm_source=github&utm_medium=startup-discounts-list) | 6 months free | Any registered company | Dec 29, 2026 |
 | [Hippo Video](https://startupperks.co/programs/hippo-video-hippo-video-for-startups?utm_source=github&utm_medium=startup-discounts-list) | Free for first 3 months, then 70% off for months 4-12 | Any startup | Dec 29, 2026 |
@@ -155,6 +155,7 @@ By what you need: [Business software](for/business-software.md) (48), [Marketing
 | [Knowlarity](https://startupperks.co/programs/knowlarity-startup-program?utm_source=github&utm_medium=startup-discounts-list) | Flat 20% discount on all Voice Offerings with 12 months validity; prepaid customers get a Flat 25% off | Any startup | Dec 29, 2026 |
 | [Leapsome](https://startupperks.co/programs/leapsome-leapsome-for-startups?utm_source=github&utm_medium=startup-discounts-list) | 20% off your contract + Leapsome Learning for free + 3-year price guarantee on a 1-year contract | Any startup | Dec 29, 2026 |
 | [LicenseSpring](https://startupperks.co/programs/licensespring-startup-program?utm_source=github&utm_medium=startup-discounts-list) | Up to 75% off on our Business Plus tier for up to 2 years | Any startup | Dec 29, 2026 |
+| [LinkedIn](https://startupperks.co/programs/linkedin-job-posting-credit?utm_source=github&utm_medium=startup-discounts-list) | $100 off your first job post<br>Ends Feb 2, 2027 | Any new customer | Dec 29, 2026 |
 | [Mailazy](https://startupperks.co/programs/mailazy-startup-program?utm_source=github&utm_medium=startup-discounts-list) | 65% off Pro for a year | Any new customer | Dec 29, 2026 |
 | [Make](https://startupperks.co/programs/make-startup-program?utm_source=github&utm_medium=startup-discounts-list) | 6 months + 50% discount on Pro or Teams Plan with 480k credits ($1,500) | Any startup | Dec 29, 2026 |
 | [MathWorks](https://startupperks.co/programs/mathworks-mathworks-startup-program?utm_source=github&utm_medium=startup-discounts-list) | Discounted MATLAB / MATLAB+Simulink suites (40-90+ add-ons), free online training, 50% off training credits | Any startup | Dec 29, 2026 |
@@ -193,10 +194,10 @@ By what you need: [Business software](for/business-software.md) (48), [Marketing
 | [Teamwork](https://startupperks.co/programs/teamwork-for-startups?utm_source=github&utm_medium=startup-discounts-list) | All Teamwork.com products free for one year | Any startup | Dec 29, 2026 |
 | [Tinybird](https://startupperks.co/programs/tinybird-startups-program?utm_source=github&utm_medium=startup-discounts-list) | 80% off for 6 months (OSS) | Any new customer | Dec 27, 2026 |
 | [Twelve Data](https://startupperks.co/programs/twelve-data-early-stage-program?utm_source=github&utm_medium=startup-discounts-list) | 20% off Twelve Data plans for 12 months | Any startup | Dec 29, 2026 |
-| [TypeDB](https://startupperks.co/programs/typedb-startup-program?utm_source=github&utm_medium=startup-discounts-list) | 50% off cloud fees, up to $10,000 | Any startup | Dec 28, 2026 |
+| [TypeDB](https://startupperks.co/programs/typedb-startup-program?utm_source=github&utm_medium=startup-discounts-list) | 50% off cloud fees, up to $10,000 | Any startup | Dec 29, 2026 |
 | [Typeform](https://startupperks.co/programs/typeform-for-startups?utm_source=github&utm_medium=startup-discounts-list) | 75% off the Business plan for a year (yearly plan only) | Any startup | Dec 28, 2026 |
 | [Upwork](https://startupperks.co/programs/upwork-business-plus-2-months-free?utm_source=github&utm_medium=startup-discounts-list) | 2 months free | Any new customer | Dec 23, 2026 |
-| [Userback](https://startupperks.co/programs/userback-userback-startup-program?utm_source=github&utm_medium=startup-discounts-list) | 25% off all annual plans for the first year | Any startup | Dec 28, 2026 |
+| [Userback](https://startupperks.co/programs/userback-userback-startup-program?utm_source=github&utm_medium=startup-discounts-list) | 25% off all annual plans for the first year | Any startup | Dec 29, 2026 |
 | [Usertick](https://startupperks.co/programs/usertick-for-startups?utm_source=github&utm_medium=startup-discounts-list) | 50% off for 12 months | Any startup | Dec 29, 2026 |
 | [Weights & Biases](https://startupperks.co/programs/weights-biases-weights-biases-for-startups?utm_source=github&utm_medium=startup-discounts-list) | 50% off the Pro plan for one year | Any startup | Dec 29, 2026 |
 | [Willow Voice](https://startupperks.co/programs/willow-voice-pro-3-months-free?utm_source=github&utm_medium=startup-discounts-list) | 3 months of Pro free | Any new customer | Oct 21, 2026 |
@@ -232,7 +233,7 @@ By what you need: [Business software](for/business-software.md) (48), [Marketing
 | [Sanity](https://startupperks.co/programs/sanity-startup-program?utm_source=github&utm_medium=startup-discounts-list) | 1-year free access to Sanity's Growth plan (value up to $9000) | Startups backed by an investor or accelerator | Dec 29, 2026 |
 | [Superhuman](https://startupperks.co/programs/superhuman-for-startups?utm_source=github&utm_medium=startup-discounts-list) | One year free on our Business Plan for up to 5 seats | Startups backed by an investor or accelerator | Dec 29, 2026 |
 | [TestGorilla](https://startupperks.co/programs/testgorilla-startup-partner-program?utm_source=github&utm_medium=startup-discounts-list) | Up to 75% off year one | Startups referred by a partner of the program | Dec 29, 2026 |
-| [ZoomInfo](https://startupperks.co/programs/zoominfo-for-startups?utm_source=github&utm_medium=startup-discounts-list) | Up to 50% off | Startups backed by an investor or accelerator | Dec 28, 2026 |
+| [ZoomInfo](https://startupperks.co/programs/zoominfo-for-startups?utm_source=github&utm_medium=startup-discounts-list) | Up to 50% off | Startups backed by an investor or accelerator | Dec 29, 2026 |
 
 ## Questions people ask
 

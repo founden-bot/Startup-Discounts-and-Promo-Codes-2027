@@ -45,7 +45,7 @@
    "conditions": "In return, TypeDB asks that you publicly share what you are building with TypeDB. Its page states no funding or age limit.",
    "lasts": "TypeDB's page does not say how long the discount runs.",
    "ends_on": null,
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "url": "https://startupperks.co/programs/typedb-startup-program?utm_source=github&utm_medium=startup-discounts-list"
   },
   {
@@ -107,6 +107,24 @@
    "ends_on": null,
    "checked": "2026-12-14",
    "url": "https://startupperks.co/programs/nyle-gap-analysis-free-trial?utm_source=github&utm_medium=startup-discounts-list"
+  },
+  {
+   "company": "LinkedIn",
+   "program": "LinkedIn first job post credit",
+   "offer": "$100 off your first job post",
+   "offer_self_funded": null,
+   "who": "Any new customer",
+   "needs_backing": false,
+   "category": "Security, Legal & HR",
+   "countries": [
+    "United States",
+    "United Kingdom"
+   ],
+   "conditions": "For LinkedIn members in the US and the UK who use LinkedIn in English, have never posted a paid job online and hold no job posting credits.",
+   "lasts": "The offer expires on February 2, 2027.",
+   "ends_on": "2027-02-02",
+   "checked": "2026-12-29",
+   "url": "https://startupperks.co/programs/linkedin-job-posting-credit?utm_source=github&utm_medium=startup-discounts-list"
   },
   {
    "company": "Affonso",
@@ -649,7 +667,7 @@
    "conditions": null,
    "lasts": "12 months",
    "ends_on": null,
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "url": "https://startupperks.co/programs/grackerai-grackerai-startup-program?utm_source=github&utm_medium=startup-discounts-list"
   },
   {
@@ -1535,7 +1553,7 @@
    "conditions": null,
    "lasts": "First year only",
    "ends_on": null,
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "url": "https://startupperks.co/programs/userback-userback-startup-program?utm_source=github&utm_medium=startup-discounts-list"
   },
   {
@@ -1657,7 +1675,7 @@
    "conditions": "Startups that have raised up to a Series A round via an approved incubator, accelerator or venture capital partner are eligible. The $4 million funding limit is stated only for the 50% price for two years, not for eligibility. ZoomInfo does not publish its list of approved partners or the restrictions it mentions.",
    "lasts": "50% off for the first two years of the subscription.",
    "ends_on": null,
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "url": "https://startupperks.co/programs/zoominfo-for-startups?utm_source=github&utm_medium=startup-discounts-list"
   },
   {

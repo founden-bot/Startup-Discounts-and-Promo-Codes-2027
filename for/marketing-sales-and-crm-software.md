@@ -52,7 +52,7 @@ description: "45 discounts on marketing, sales and CRM software for startups in 
 | [Braze](https://startupperks.co/programs/braze-for-startups?utm_source=github&utm_medium=startup-discounts-list) | Four months of free access to the Braze platform, including support for up to 2 million monthly active users (MAU) and 120 million emails | Startups backed by an investor or accelerator | Dec 28, 2026 |
 | [Document360](https://startupperks.co/programs/document360-document360-startup-program?utm_source=github&utm_medium=startup-discounts-list) | 50% off; billed for 6 months but get a 12-month subscription | Startups backed by an investor or accelerator | Dec 29, 2026 |
 | [Gist](https://startupperks.co/programs/gist-gist-startup-plan?utm_source=github&utm_medium=startup-discounts-list) | 93% discount off our Premium plan | Any startup | Dec 7, 2026 |
-| [GrackerAI](https://startupperks.co/programs/grackerai-grackerai-startup-program?utm_source=github&utm_medium=startup-discounts-list) | 50% off the Team plan for your first 12 months | Any startup | Dec 28, 2026 |
+| [GrackerAI](https://startupperks.co/programs/grackerai-grackerai-startup-program?utm_source=github&utm_medium=startup-discounts-list) | 50% off the Team plan for your first 12 months | Any startup | Dec 29, 2026 |
 | [Hippo Video](https://startupperks.co/programs/hippo-video-hippo-video-for-startups?utm_source=github&utm_medium=startup-discounts-list) | Free for first 3 months, then 70% off for months 4-12 | Any startup | Dec 29, 2026 |
 | [HubSpot](https://startupperks.co/programs/hubspot-for-startups?utm_source=github&utm_medium=startup-discounts-list) | 90% off in year one | Startups backed by an investor or accelerator | Dec 29, 2026 |
 | [Intercom](https://startupperks.co/programs/intercom-early-stage-program?utm_source=github&utm_medium=startup-discounts-list) | Up to 96% off | Any startup | Dec 29, 2026 |
@@ -61,6 +61,6 @@ description: "45 discounts on marketing, sales and CRM software for startups in 
 | [Nutshell](https://startupperks.co/programs/nutshell-promo-codes?utm_source=github&utm_medium=startup-discounts-list) | 10% off your first year of Nutshell for any plan | Any new customer | Dec 29, 2026 |
 | [Squarespace](https://startupperks.co/programs/squarespace-squarespace-circle?utm_source=github&utm_medium=startup-discounts-list) | 10%–25% discount on new annual subscriptions + 3–12-month extended free website trials | Any new customer | Oct 28, 2026 |
 | [Typeform](https://startupperks.co/programs/typeform-for-startups?utm_source=github&utm_medium=startup-discounts-list) | 75% off the Business plan for a year (yearly plan only) | Any startup | Dec 28, 2026 |
-| [Userback](https://startupperks.co/programs/userback-userback-startup-program?utm_source=github&utm_medium=startup-discounts-list) | 25% off all annual plans for the first year | Any startup | Dec 28, 2026 |
-| [ZoomInfo](https://startupperks.co/programs/zoominfo-for-startups?utm_source=github&utm_medium=startup-discounts-list) | Up to 50% off | Startups backed by an investor or accelerator | Dec 28, 2026 |
+| [Userback](https://startupperks.co/programs/userback-userback-startup-program?utm_source=github&utm_medium=startup-discounts-list) | 25% off all annual plans for the first year | Any startup | Dec 29, 2026 |
+| [ZoomInfo](https://startupperks.co/programs/zoominfo-for-startups?utm_source=github&utm_medium=startup-discounts-list) | Up to 50% off | Startups backed by an investor or accelerator | Dec 29, 2026 |
 
