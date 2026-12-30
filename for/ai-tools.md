@@ -5,7 +5,7 @@ description: "13 discounts on AI tools for startups in 2027, from AgentTeams, Ko
 
 # Discounts and promo codes for AI tools, 2027
 
-**13 discounts that hold now. Updated Dec 29, 2026.**
+**13 discounts that hold now. Updated Dec 30, 2026.**
 
 [All discounts and codes](../README.md)
 
@@ -24,11 +24,11 @@ description: "13 discounts on AI tools for startups in 2027, from AgentTeams, Ko
 
 | Company | You pay less | Who can get it | Checked |
 |---|---|---|---|
-| [Arize AI](https://startupperks.co/programs/arize-ai-arize-for-startups?utm_source=github&utm_medium=startup-discounts-list) | 6 months of Free AX Pro | Any startup | Dec 29, 2026 |
+| [Arize AI](https://startupperks.co/programs/arize-ai-arize-for-startups?utm_source=github&utm_medium=startup-discounts-list) | 6 months of Free AX Pro | Any startup | Dec 30, 2026 |
 | [Datalab](https://startupperks.co/programs/datalab-startup-program?utm_source=github&utm_medium=startup-discounts-list) | 33% off pricing for your first year | Any startup | Dec 29, 2026 |
-| [Evidently AI](https://startupperks.co/programs/evidently-ai-startup-program?utm_source=github&utm_medium=startup-discounts-list) | Up to 90% discount for 6 months | Any startup | Dec 29, 2026 |
-| [Helicone](https://startupperks.co/programs/helicone-helicone-startup-discount?utm_source=github&utm_medium=startup-discounts-list) | 50% off first year | Any startup | Dec 28, 2026 |
+| [Evidently AI](https://startupperks.co/programs/evidently-ai-startup-program?utm_source=github&utm_medium=startup-discounts-list) | Up to 90% discount for 6 months | Any startup | Dec 30, 2026 |
+| [Helicone](https://startupperks.co/programs/helicone-helicone-startup-discount?utm_source=github&utm_medium=startup-discounts-list) | 50% off first year | Any startup | Dec 30, 2026 |
 | [SAIHM](https://startupperks.co/programs/saihm-pro-four-months-half-price?utm_source=github&utm_medium=startup-discounts-list) | 50% off for four months<br>Ends Jun 30, 2027 | Any new customer | Dec 28, 2026 |
-| [Supermemory](https://startupperks.co/programs/supermemory-startup-program?utm_source=github&utm_medium=startup-discounts-list) | Scale plan free for three months, including its included usage, plus dedicated support | Any new customer | Dec 29, 2026 |
-| [Weights & Biases](https://startupperks.co/programs/weights-biases-weights-biases-for-startups?utm_source=github&utm_medium=startup-discounts-list) | 50% off the Pro plan for one year | Any startup | Dec 29, 2026 |
+| [Supermemory](https://startupperks.co/programs/supermemory-startup-program?utm_source=github&utm_medium=startup-discounts-list) | Scale plan free for three months, including its included usage, plus dedicated support | Any new customer | Dec 30, 2026 |
+| [Weights & Biases](https://startupperks.co/programs/weights-biases-weights-biases-for-startups?utm_source=github&utm_medium=startup-discounts-list) | 50% off the Pro plan for one year | Any startup | Dec 30, 2026 |
 

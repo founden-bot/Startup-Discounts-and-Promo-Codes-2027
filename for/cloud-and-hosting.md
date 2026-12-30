@@ -5,7 +5,7 @@ description: "5 discounts on cloud and hosting for startups in 2027, from UpClou
 
 # Discounts and promo codes for cloud and hosting, 2027
 
-**5 discounts that hold now. Updated Dec 29, 2026.**
+**5 discounts that hold now. Updated Dec 30, 2026.**
 
 [All discounts and codes](../README.md)
 
@@ -22,5 +22,5 @@ description: "5 discounts on cloud and hosting for startups in 2027, from UpClou
 | [Biznet Gio](https://startupperks.co/programs/biznet-gio-new-user-discount?utm_source=github&utm_medium=startup-discounts-list) | 26% discount | Any new customer | Dec 24, 2026 |
 | [IDrive Inc.](https://startupperks.co/programs/idrive-inc-idrive-personal-first-year-offer?utm_source=github&utm_medium=startup-discounts-list) | 90% off for the first year | Any new customer | Oct 23, 2026 |
 | [Porter](https://startupperks.co/programs/porter-startups-deal?utm_source=github&utm_medium=startup-discounts-list) | 6 months free | Any startup | Dec 26, 2026 |
-| [Servebolt](https://startupperks.co/programs/servebolt-servebolt-startup-program?utm_source=github&utm_medium=startup-discounts-list) | 50% off all Servebolt plans, starting from the Pro plan, for one year | Any startup | Dec 29, 2026 |
+| [Servebolt](https://startupperks.co/programs/servebolt-servebolt-startup-program?utm_source=github&utm_medium=startup-discounts-list) | 50% off all Servebolt plans, starting from the Pro plan, for one year | Any startup | Dec 30, 2026 |
 

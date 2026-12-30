@@ -5,7 +5,7 @@ description: "45 discounts on marketing, sales and CRM software for startups in 
 
 # Discounts and promo codes for marketing, sales and CRM software, 2027
 
-**45 discounts that hold now. Updated Dec 29, 2026.**
+**45 discounts that hold now. Updated Dec 30, 2026.**
 
 [All discounts and codes](../README.md)
 
@@ -30,6 +30,7 @@ description: "45 discounts on marketing, sales and CRM software for startups in 
 | [Qwoted](https://startupperks.co/deals/qwoted?utm_source=github&utm_medium=startup-discounts-list) | $50 off first payment<br>With a code: it is on the page | Journalist-source matching platform with a free Basic plan for experts. | No end date stated | Dec 26, 2026 |
 | [Reddit Ads](https://startupperks.co/deals/reddit-ads?utm_source=github&utm_medium=startup-discounts-list) | $1,000 ad credit after $1,000 spend for eligible new advertisers<br>With a code: it is on the page | Startup Ad Credits | No end date stated | Dec 28, 2026 |
 | [Sender](https://startupperks.co/deals/sender?utm_source=github&utm_medium=startup-discounts-list) | New users get 40% off Pro for 24 months or 30% off annual plans | Sender is an email and SMS marketing tool with a Free Forever plan for up to 2,500 subscribers and 15,000 emails a month. | Dec 31, 2026 | Dec 27, 2026 |
+| [SendPulse](https://startupperks.co/deals/sendpulse?utm_source=github&utm_medium=startup-discounts-list) | $20 toward any plan for new SendPulse users<br>With a code: it is on the page | SendPulse is an email marketing tool with chatbots, pop-ups and a CRM in the same account. | No end date stated | Dec 30, 2026 |
 | [SEOSpace](https://startupperks.co/deals/seospace?utm_source=github&utm_medium=startup-discounts-list) | $30 a month off Orbit for 3 months<br>With a code: it is on the page | SEOSpace is an SEO plugin and audit tool built for Squarespace sites. | Dec 31, 2026 | Dec 27, 2026 |
 | [Sollo](https://startupperks.co/deals/sollo?utm_source=github&utm_medium=startup-discounts-list) | 20% off for 3 months | Sollo is a sales platform for solopreneurs that finds leads, lets you message them from one inbox and drafts what to say. | No end date stated | Dec 29, 2026 |
 | [SurfacedBy](https://startupperks.co/deals/surfacedby?utm_source=github&utm_medium=startup-discounts-list) | 10% off first 12 months<br>With a code: it is on the page | SurfacedBy measures and improves how ChatGPT, Perplexity and Gemini recommend your startup across buyer prompts. | No end date stated | Dec 26, 2026 |
@@ -44,23 +45,22 @@ description: "45 discounts on marketing, sales and CRM software for startups in 
 
 | Company | You pay less | Who can get it | Checked |
 |---|---|---|---|
-| [Affonso](https://startupperks.co/programs/affonso-for-startups?utm_source=github&utm_medium=startup-discounts-list) | 50% off in year one, 25% off in year two, and 10% off in year three | Any startup | Dec 29, 2026 |
-| [Apollo.io](https://startupperks.co/programs/apollo-for-startups?utm_source=github&utm_medium=startup-discounts-list) | 50% off Apollo's Basic or Professional plan for 1 year (up to 5 seats) | Startups referred by a partner of the program | Dec 29, 2026 |
+| [Affonso](https://startupperks.co/programs/affonso-for-startups?utm_source=github&utm_medium=startup-discounts-list) | 50% off in year one, 25% off in year two, and 10% off in year three | Any startup | Dec 30, 2026 |
+| [Apollo.io](https://startupperks.co/programs/apollo-for-startups?utm_source=github&utm_medium=startup-discounts-list) | 50% off Apollo's Basic or Professional plan for 1 year (up to 5 seats) | Startups referred by a partner of the program | Dec 30, 2026 |
 | [Attio](https://startupperks.co/programs/attio-startup-program?utm_source=github&utm_medium=startup-discounts-list) | 80% off the annual Pro plan and credits for the first year; 30% off the second year | Startups backed by an investor or accelerator | Dec 29, 2026 |
-| [beket.ai](https://startupperks.co/programs/beket-startup-and-nonprofit-pricing?utm_source=github&utm_medium=startup-discounts-list) | 30% off the first year of Pro, annual billing only | Any registered company | Dec 29, 2026 |
+| [beket.ai](https://startupperks.co/programs/beket-startup-and-nonprofit-pricing?utm_source=github&utm_medium=startup-discounts-list) | 30% off the first year of Pro, annual billing only | Any registered company | Dec 30, 2026 |
 | [BigMarker](https://startupperks.co/programs/bigmarker-bigmarker-for-startups?utm_source=github&utm_medium=startup-discounts-list) | 50% off first 2 months | Any new customer | Dec 29, 2026 |
-| [Braze](https://startupperks.co/programs/braze-for-startups?utm_source=github&utm_medium=startup-discounts-list) | Four months of free access to the Braze platform, including support for up to 2 million monthly active users (MAU) and 120 million emails | Startups backed by an investor or accelerator | Dec 28, 2026 |
+| [Braze](https://startupperks.co/programs/braze-for-startups?utm_source=github&utm_medium=startup-discounts-list) | Four months of free access to the Braze platform, including support for up to 2 million monthly active users (MAU) and 120 million emails | Startups backed by an investor or accelerator | Dec 30, 2026 |
 | [Document360](https://startupperks.co/programs/document360-document360-startup-program?utm_source=github&utm_medium=startup-discounts-list) | 50% off; billed for 6 months but get a 12-month subscription | Startups backed by an investor or accelerator | Dec 29, 2026 |
-| [Gist](https://startupperks.co/programs/gist-gist-startup-plan?utm_source=github&utm_medium=startup-discounts-list) | 93% discount off our Premium plan | Any startup | Dec 7, 2026 |
 | [GrackerAI](https://startupperks.co/programs/grackerai-grackerai-startup-program?utm_source=github&utm_medium=startup-discounts-list) | 50% off the Team plan for your first 12 months | Any startup | Dec 29, 2026 |
 | [Hippo Video](https://startupperks.co/programs/hippo-video-hippo-video-for-startups?utm_source=github&utm_medium=startup-discounts-list) | Free for first 3 months, then 70% off for months 4-12 | Any startup | Dec 29, 2026 |
-| [HubSpot](https://startupperks.co/programs/hubspot-for-startups?utm_source=github&utm_medium=startup-discounts-list) | 90% off in year one | Startups backed by an investor or accelerator | Dec 29, 2026 |
-| [Intercom](https://startupperks.co/programs/intercom-early-stage-program?utm_source=github&utm_medium=startup-discounts-list) | Up to 96% off | Any startup | Dec 29, 2026 |
-| [Knowlarity](https://startupperks.co/programs/knowlarity-startup-program?utm_source=github&utm_medium=startup-discounts-list) | Flat 20% discount on all Voice Offerings with 12 months validity; prepaid customers get a Flat 25% off | Any startup | Dec 29, 2026 |
-| [Mailazy](https://startupperks.co/programs/mailazy-startup-program?utm_source=github&utm_medium=startup-discounts-list) | 65% off Pro for a year | Any new customer | Dec 29, 2026 |
-| [Nutshell](https://startupperks.co/programs/nutshell-promo-codes?utm_source=github&utm_medium=startup-discounts-list) | 10% off your first year of Nutshell for any plan | Any new customer | Dec 29, 2026 |
+| [HubSpot](https://startupperks.co/programs/hubspot-for-startups?utm_source=github&utm_medium=startup-discounts-list) | 90% off in year one | Startups backed by an investor or accelerator | Dec 30, 2026 |
+| [Intercom](https://startupperks.co/programs/intercom-early-stage-program?utm_source=github&utm_medium=startup-discounts-list) | 93% off Intercom + 1 year of Fin free | Any startup | Dec 30, 2026 |
+| [Knowlarity](https://startupperks.co/programs/knowlarity-startup-program?utm_source=github&utm_medium=startup-discounts-list) | Flat 20% discount on all Voice Offerings with 12 months validity; prepaid customers get a Flat 25% off | Any startup | Dec 30, 2026 |
+| [Mailazy](https://startupperks.co/programs/mailazy-startup-program?utm_source=github&utm_medium=startup-discounts-list) | 65% off Pro for a year | Any new customer | Dec 30, 2026 |
+| [Nutshell](https://startupperks.co/programs/nutshell-promo-codes?utm_source=github&utm_medium=startup-discounts-list) | 10% off your first year of Nutshell for any plan | Any new customer | Dec 30, 2026 |
 | [Squarespace](https://startupperks.co/programs/squarespace-squarespace-circle?utm_source=github&utm_medium=startup-discounts-list) | 10%–25% discount on new annual subscriptions + 3–12-month extended free website trials | Any new customer | Oct 28, 2026 |
-| [Typeform](https://startupperks.co/programs/typeform-for-startups?utm_source=github&utm_medium=startup-discounts-list) | 75% off the Business plan for a year (yearly plan only) | Any startup | Dec 28, 2026 |
+| [Typeform](https://startupperks.co/programs/typeform-for-startups?utm_source=github&utm_medium=startup-discounts-list) | 75% off the Business plan for a year (yearly plan only) | Any startup | Dec 30, 2026 |
 | [Userback](https://startupperks.co/programs/userback-userback-startup-program?utm_source=github&utm_medium=startup-discounts-list) | 25% off all annual plans for the first year | Any startup | Dec 29, 2026 |
 | [ZoomInfo](https://startupperks.co/programs/zoominfo-for-startups?utm_source=github&utm_medium=startup-discounts-list) | Up to 50% off | Startups backed by an investor or accelerator | Dec 29, 2026 |
 
