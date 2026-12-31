@@ -1,11 +1,11 @@
 ---
 title: "Discounts and promo codes for databases and data tools, 2027"
-description: "9 discounts on databases and data tools for startups in 2027, from Homesage.ai, ScrapeAtlas, MotherDuck, TypeDB and others."
+description: "10 discounts on databases and data tools for startups in 2027, from Homesage.ai, Raff Databases, ScrapeAtlas, MotherDuck and others."
 ---
 
 # Discounts and promo codes for databases and data tools, 2027
 
-**9 discounts that hold now. Updated Dec 30, 2026.**
+**10 discounts that hold now. Updated Dec 31, 2026.**
 
 [All discounts and codes](../README.md)
 
@@ -14,6 +14,7 @@ description: "9 discounts on databases and data tools for startups in 2027, from
 | Tool | You pay less | What it is | Until | Checked |
 |---|---|---|---|---|
 | [Homesage.ai](https://startupperks.co/deals/homesage-ai?utm_source=github&utm_medium=startup-discounts-list) | 25% off all plans<br>With a code: it is on the page | Homesage.ai starts every new account with 300 free credits to try its real estate data, reports. | Dec 31, 2026 | Dec 27, 2026 |
+| [Raff Databases](https://startupperks.co/deals/raff-technologies?utm_source=github&utm_medium=startup-discounts-list) | 30% off the first month on servers, databases, and apps | Raff Technologies runs managed PostgreSQL, MySQL, Valkey, ClickHouse and Kafka. Every account gets one free managed PostgreSQL. | No end date stated | Dec 30, 2026 |
 | [ScrapeAtlas](https://startupperks.co/deals/scrapeatlas?utm_source=github&utm_medium=startup-discounts-list) | 31% off every credit pack | ScrapeAtlas is a pay-as-you-go social media data API with a hosted MCP server and CLI for developers and AI agents. | Dec 31, 2026 | Dec 27, 2026 |
 
 ## Startup rates
