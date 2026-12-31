@@ -30,7 +30,7 @@
    "conditions": "Less than $5M in funding (bootstrapped welcome), fewer than 20 employees, and a new customer or existing Free-plan customer.",
    "lasts": "Annual commitment structure.",
    "ends_on": null,
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "url": "https://startupperks.co/programs/motherduck-startup-program?utm_source=github&utm_medium=startup-discounts-list"
   },
   {
@@ -45,7 +45,7 @@
    "conditions": "In return, TypeDB asks that you publicly share what you are building with TypeDB. Its page states no funding or age limit.",
    "lasts": "TypeDB's page does not say how long the discount runs.",
    "ends_on": null,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "url": "https://startupperks.co/programs/typedb-startup-program?utm_source=github&utm_medium=startup-discounts-list"
   },
   {
@@ -60,7 +60,7 @@
    "conditions": "Fewer than 20 employees, raised under $5M total, and not currently a paying Sanity customer. Available only through partner VC firms/incubators.",
    "lasts": "12-month free term, then $15/seat/month Growth plan.",
    "ends_on": null,
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "url": "https://startupperks.co/programs/sanity-startup-program?utm_source=github&utm_medium=startup-discounts-list"
   },
   {
@@ -155,7 +155,7 @@
    "conditions": "For SaaS startups founded less than three years ago, with under $25k in monthly recurring revenue and less than $3M raised. Open to new Affonso customers, or free accounts created within the past 90 days that have never been on a paid plan. Affonso reviews each application.",
    "lasts": "Three years, stepping down from 50% to 25% to 10% off.",
    "ends_on": null,
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "url": "https://startupperks.co/programs/affonso-for-startups?utm_source=github&utm_medium=startup-discounts-list"
   },
   {
@@ -170,7 +170,7 @@
    "conditions": "The company must have raised less than $1.5M in funding or be a nonprofit organization.",
    "lasts": "Ongoing",
    "ends_on": null,
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "url": "https://startupperks.co/programs/aikido-security-aikido-for-startups?utm_source=github&utm_medium=startup-discounts-list"
   },
   {
@@ -185,7 +185,7 @@
    "conditions": "VC-backed, Seed through Series C, with fewer than 1,000 employees. No revenue requirement.",
    "lasts": "12 months at the locked 50% rate; no auto-renewal at full price.",
    "ends_on": null,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "url": "https://startupperks.co/programs/alaris-security-startup-shield?utm_source=github&utm_medium=startup-discounts-list"
   },
   {
@@ -200,7 +200,7 @@
    "conditions": "Under $5M raised in total (up to and including Series A), a live project, and an existing Apify account on a company email (free email providers are declined). An active Scale plan is kept for the whole discount period.",
    "lasts": "Shown as 6 months of Scale subscription, extendable to 12 months on request.",
    "ends_on": null,
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "url": "https://startupperks.co/programs/apify-for-startups?utm_source=github&utm_medium=startup-discounts-list"
   },
   {
@@ -215,7 +215,7 @@
    "conditions": "Fewer than 20 employees, no existing Apollo subscription, a valid company domain, and affiliation with an Apollo startup ecosystem partner (VC, accelerator or community).",
    "lasts": "50% off for the first year.",
    "ends_on": null,
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "url": "https://startupperks.co/programs/apollo-for-startups?utm_source=github&utm_medium=startup-discounts-list"
   },
   {
@@ -245,7 +245,7 @@
    "conditions": "For first-time Arize customers building an AI-native product who are Series A or earlier, or have raised less than $15M. Existing customers cannot apply.",
    "lasts": null,
    "ends_on": null,
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "url": "https://startupperks.co/programs/arize-ai-arize-for-startups?utm_source=github&utm_medium=startup-discounts-list"
   },
   {
@@ -260,7 +260,7 @@
    "conditions": null,
    "lasts": "First pentest only",
    "ends_on": null,
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "url": "https://startupperks.co/programs/astra-security-astra-pentest-for-startups?utm_source=github&utm_medium=startup-discounts-list"
   },
   {
@@ -290,7 +290,7 @@
    "conditions": "Must be venture-backed or affiliated with an Attio startup partner, signed up within the last 90 days and incorporated less than 5 years ago. The discount is valid for workspaces of up to 10 seats.",
    "lasts": "Year-one and year-two tiered discount; no stated application deadline.",
    "ends_on": null,
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "url": "https://startupperks.co/programs/attio-startup-program?utm_source=github&utm_medium=startup-discounts-list"
   },
   {
@@ -305,7 +305,7 @@
    "conditions": null,
    "lasts": "12 months",
    "ends_on": null,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "url": "https://startupperks.co/programs/beefree-beefree-sdk-startup-program?utm_source=github&utm_medium=startup-discounts-list"
   },
   {
@@ -367,7 +367,7 @@
    "conditions": "Must be a VC-backed startup, typically routed through a participating VC partner.",
    "lasts": "Four months free.",
    "ends_on": null,
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "url": "https://startupperks.co/programs/braze-for-startups?utm_source=github&utm_medium=startup-discounts-list"
   },
   {
@@ -382,7 +382,7 @@
    "conditions": null,
    "lasts": "Annual plan (while eligible)",
    "ends_on": null,
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "url": "https://startupperks.co/programs/browse-ai-browse-ai-startup-program?utm_source=github&utm_medium=startup-discounts-list"
   },
   {
@@ -412,7 +412,7 @@
    "conditions": "Founded within the last 5 years; under $5M total funding; operating a live website/product; no paid ConfigCat subscription in the past 12 months. VC/accelerator backing is not required. In exchange participants provide an honest public review (G2/TrustRadius/Trustpilot), a case study, and occasional feedback; the Year-2 discount requires completing these commitments.",
    "lasts": "Two-year discount (50% then 25%); rolling applications, no deadline",
    "ends_on": null,
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "url": "https://startupperks.co/programs/configcat-configcat-startup-program?utm_source=github&utm_medium=startup-discounts-list"
   },
   {
@@ -427,7 +427,7 @@
    "conditions": "For startups at Series A or earlier with fewer than 20 employees, less than 3 years old, that have raised less than $3M, with a live website or an MVP-stage product. Applicant must already be on at least the Convex Starter plan with a card on file.",
    "lasts": "Free Professional for up to 12 months; ongoing program.",
    "ends_on": null,
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "url": "https://startupperks.co/programs/convex-for-startups?utm_source=github&utm_medium=startup-discounts-list"
   },
   {
@@ -444,7 +444,7 @@
    "conditions": "Requires buying a CorpNet formation package; prices exclude state fees, shipping and handling and a 3% convenience fee.",
    "lasts": "Registered agent free for the first year (60 days on Basic), then paid",
    "ends_on": null,
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "url": "https://startupperks.co/programs/corpnet-corpnet-business-filings?utm_source=github&utm_medium=startup-discounts-list"
   },
   {
@@ -534,7 +534,7 @@
    "conditions": "A tech startup that is less than 2 years old or has raised less than $5M in funding. Sign up for a free Evidently account before applying.",
    "lasts": "Credits towards the Expert tier for 6 months.",
    "ends_on": null,
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "url": "https://startupperks.co/programs/evidently-ai-startup-program?utm_source=github&utm_medium=startup-discounts-list"
   },
   {
@@ -564,7 +564,7 @@
    "conditions": "Founded less than 3 years ago, less than 5M euros raised in total, new to Financica, and building a product or service (not an agency or consultancy). The 5M euro cap is shown in euros.",
    "lasts": "80% off for 12 months, then the regular price.",
    "ends_on": null,
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "url": "https://startupperks.co/programs/financica-startup-program?utm_source=github&utm_medium=startup-discounts-list"
   },
   {
@@ -594,7 +594,7 @@
    "conditions": "Backed by a Framer approved partner (the application lists them); new Framer user (no existing account with a published website); pre-seed or seed stage; live website and business email (not personal Gmail or Outlook). Agencies and service businesses are excluded.",
    "lasts": "Free for one year on the Pro plan.",
    "ends_on": null,
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "url": "https://startupperks.co/programs/framer-for-startups?utm_source=github&utm_medium=startup-discounts-list"
   },
   {
@@ -624,7 +624,7 @@
    "conditions": "Externally funded only (bootstrapped not eligible). Pre-seed/seed up to $5M raised; Series A/B up to $20M.",
    "lasts": "12-month free term, then discounted Year 2.",
    "ends_on": null,
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "url": "https://startupperks.co/programs/gitlab-for-startups?utm_source=github&utm_medium=startup-discounts-list"
   },
   {
@@ -654,7 +654,7 @@
    "conditions": null,
    "lasts": "12 months",
    "ends_on": null,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "url": "https://startupperks.co/programs/grackerai-grackerai-startup-program?utm_source=github&utm_medium=startup-discounts-list"
   },
   {
@@ -684,7 +684,7 @@
    "conditions": "Company under 2 years old and less than $5M in funding.",
    "lasts": null,
    "ends_on": null,
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "url": "https://startupperks.co/programs/helicone-helicone-startup-discount?utm_source=github&utm_medium=startup-discounts-list"
   },
   {
@@ -699,7 +699,7 @@
    "conditions": "Must be a new Help Scout customer, an incorporated tech startup less than two years old, generating under $1M in annual recurring revenue (ARR).",
    "lasts": "6 months free, then standard pricing.",
    "ends_on": null,
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "url": "https://startupperks.co/programs/help-scout-for-startups?utm_source=github&utm_medium=startup-discounts-list"
   },
   {
@@ -746,7 +746,7 @@
    "conditions": "90% tier: raised pre-seed, seed or Series A (not Series B or later), and affiliated with an approved partner or with verified venture funding. 30% tier: associated with an approved entrepreneurial organization.",
    "lasts": "Discount steps down over 2-3 years by tier.",
    "ends_on": null,
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "url": "https://startupperks.co/programs/hubspot-for-startups?utm_source=github&utm_medium=startup-discounts-list"
   },
   {
@@ -776,7 +776,7 @@
    "conditions": "Raised up to $10M in funding, fewer than 15 employees, and not currently an Intercom customer.",
    "lasts": "Three-year tiered discount decreasing annually",
    "ends_on": null,
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "url": "https://startupperks.co/programs/intercom-early-stage-program?utm_source=github&utm_medium=startup-discounts-list"
   },
   {
@@ -791,7 +791,7 @@
    "conditions": "Privately held company founded within the last 5 years; capped at 10 licenses/subscriptions per tool category.",
    "lasts": "Discount expires 5 years after approval or once the discounted purchase limit is reached",
    "ends_on": null,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "url": "https://startupperks.co/programs/jetbrains-startups?utm_source=github&utm_medium=startup-discounts-list"
   },
   {
@@ -836,7 +836,7 @@
    "conditions": "Founded less than 3 years ago, a team of fewer than 15 people, and not an existing LicenseSpring customer. The discount is 'up to' 75%; LicenseSpring follows up with applicants who qualify.",
    "lasts": "Up to 2 years.",
    "ends_on": null,
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "url": "https://startupperks.co/programs/licensespring-startup-program?utm_source=github&utm_medium=startup-discounts-list"
   },
   {
@@ -866,7 +866,7 @@
    "conditions": "Incorporated less than 12 months ago (counted from the certificate of incorporation), under $3M raised in total including pre-seed, SAFEs, notes and grants, fewer than 25 people (full-time equivalents, founders included) and new to paid Mailazy. Bootstrapped companies qualify. Eligibility is checked once, when you apply.",
    "lasts": "One year from the day the discount is applied, then the normal yearly Pro price of $490 unless you change plans.",
    "ends_on": null,
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "url": "https://startupperks.co/programs/mailazy-startup-program?utm_source=github&utm_medium=startup-discounts-list"
   },
   {
@@ -881,7 +881,7 @@
    "conditions": "Must not be a current paying Make customer, must be less than 5 years old with less than 50 people, and must not provide AI automation services.",
    "lasts": "Benefit period is 3-6 months of free operations plus a 50% discount.",
    "ends_on": null,
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "url": "https://startupperks.co/programs/make-startup-program?utm_source=github&utm_medium=startup-discounts-list"
   },
   {
@@ -911,7 +911,7 @@
    "conditions": "For startups, non-profits and educational organizations; MeetGeek's page states no further criteria and reviews each request.",
    "lasts": "For the life of the subscription.",
    "ends_on": null,
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "url": "https://startupperks.co/programs/meetgeek-startup-discount?utm_source=github&utm_medium=startup-discounts-list"
   },
   {
@@ -958,7 +958,7 @@
    "conditions": "Only for members of Carta's Startup Stack perks program.",
    "lasts": null,
    "ends_on": null,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "url": "https://startupperks.co/programs/nightfall-ai-nightfall-for-startups?utm_source=github&utm_medium=startup-discounts-list"
   },
   {
@@ -973,7 +973,7 @@
    "conditions": "For new Nutshell customers. Use one code when you subscribe; after the free month or the first year, the regular price applies.",
    "lasts": "One-time: one free month, or 10% off the first year; regular prices after that.",
    "ends_on": null,
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "url": "https://startupperks.co/programs/nutshell-promo-codes?utm_source=github&utm_medium=startup-discounts-list"
   },
   {
@@ -1068,7 +1068,7 @@
    "conditions": "Less than 5 years old, 25 or fewer employees, venture-backed with less than $5M in funding, a verifiable business entity, less than $1M in annual recurring revenue, and never a Paylode client before. Startups that do not meet this are pointed to Paylode's other plans.",
    "lasts": "24 months in total: 50% off the first year, then 25% off the second year.",
    "ends_on": null,
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "url": "https://startupperks.co/programs/paylode-early-stage-startup-program?utm_source=github&utm_medium=startup-discounts-list"
   },
   {
@@ -1083,7 +1083,7 @@
    "conditions": "Early-stage VC-backed, up to $5M in funding, support team of 10 or fewer, new customer (not already a Plain customer).",
    "lasts": "12 months",
    "ends_on": null,
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "url": "https://startupperks.co/programs/plain-plain-for-startups?utm_source=github&utm_medium=startup-discounts-list"
   },
   {
@@ -1113,7 +1113,7 @@
    "conditions": "Under five years old with less than $5M in funding; new Qdrant Cloud users only (accounts under 30 days old may apply); agencies and dev shops excluded; wait 2 months to reapply.",
    "lasts": "Discount valid 12 months from acceptance.",
    "ends_on": null,
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "url": "https://startupperks.co/programs/qdrant-for-startups?utm_source=github&utm_medium=startup-discounts-list"
   },
   {
@@ -1145,7 +1145,7 @@
    "conditions": "Minimum 5 Reclaim seats, under 100 employees, raised under $10M, founded less than 5 years ago.",
    "lasts": "Discount applies for 3 years",
    "ends_on": null,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "url": "https://startupperks.co/programs/reclaim-ai-reclaim-for-startups-startup-discount?utm_source=github&utm_medium=startup-discounts-list"
   },
   {
@@ -1175,7 +1175,7 @@
    "conditions": "Must have raised up to a Series A round from a VC firm, accelerator, incubator, or similar startup-enabling organization.",
    "lasts": "15% off for the first 12 months, then standard pricing.",
    "ends_on": null,
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "url": "https://startupperks.co/programs/remote-for-startups?utm_source=github&utm_medium=startup-discounts-list"
   },
   {
@@ -1190,7 +1190,7 @@
    "conditions": null,
    "lasts": "10 months",
    "ends_on": null,
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "url": "https://startupperks.co/programs/remotepass-remotepass-startup-program?utm_source=github&utm_medium=startup-discounts-list"
   },
   {
@@ -1205,7 +1205,7 @@
    "conditions": "Fewer than 100 employees, less than $50M raised, and less than 5 years in business. Y Combinator companies are included.",
    "lasts": "Ongoing program; discount applies to eligible startups",
    "ends_on": null,
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "url": "https://startupperks.co/programs/rootly-rootly-startup-program?utm_source=github&utm_medium=startup-discounts-list"
   },
   {
@@ -1220,7 +1220,7 @@
    "conditions": "New customer, fewer than 20 developers, founded less than 10 years ago and pre-Series A.",
    "lasts": "First 12 months, then standard team-plan pricing.",
    "ends_on": null,
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "url": "https://startupperks.co/programs/safestack-startup-discount?utm_source=github&utm_medium=startup-discounts-list"
   },
   {
@@ -1250,7 +1250,7 @@
    "conditions": "New to ScaleGrid; qualification during signup or via contact.",
    "lasts": null,
    "ends_on": null,
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "url": "https://startupperks.co/programs/scalegrid-scalegrid-startup-saver-program?utm_source=github&utm_medium=startup-discounts-list"
   },
   {
@@ -1280,7 +1280,7 @@
    "conditions": "Founded less than 3 years ago, annual revenue of at most EUR 500,000, at least 40% of stock privately held, and new to Servebolt. Servebolt invites startups outside these limits to apply anyway and may decline without giving a reason.",
    "lasts": "50% off for the first year",
    "ends_on": null,
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "url": "https://startupperks.co/programs/servebolt-servebolt-startup-program?utm_source=github&utm_medium=startup-discounts-list"
   },
   {
@@ -1295,7 +1295,7 @@
    "conditions": "Founded within the last 5 years and operating independently (not a subsidiary, agency spinout or internal corporate venture), actively building a product, with a core team of 15 or fewer.",
    "lasts": "$20 a month for 12 months, then standard pricing.",
    "ends_on": null,
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "url": "https://startupperks.co/programs/shakebug-startup-plan?utm_source=github&utm_medium=startup-discounts-list"
   },
   {
@@ -1360,7 +1360,7 @@
    "conditions": "For companies founded or incorporated in the last 2 years that are new to SimpleVox, one discount per company; you can ask while you are still incorporating. It covers monthly billing only (yearly plans already include 2 months free), and SimpleVox reviews each request and answers by email. Sending business texts needs a one-time $19.50 registration.",
    "lasts": "3 free monthly bills after approval, then the plan's regular monthly price.",
    "ends_on": null,
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "url": "https://startupperks.co/programs/simplevox-startup-program?utm_source=github&utm_medium=startup-discounts-list"
   },
   {
@@ -1450,7 +1450,7 @@
    "conditions": "Accounts with an existing monthly or annual subscription are ineligible. Participants must agree to a testimonial/case study during the program.",
    "lasts": "1 year (365 days) of free access.",
    "ends_on": null,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "url": "https://startupperks.co/programs/teamwork-for-startups?utm_source=github&utm_medium=startup-discounts-list"
   },
   {
@@ -1495,7 +1495,7 @@
    "conditions": "Up to $1M in funding, less than 2 years old, 10 employees or fewer, a legal entity with an email on the company domain (same use as its domain), and not yet a Twelve Data customer.",
    "lasts": "20% off for the first 12 months.",
    "ends_on": null,
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "url": "https://startupperks.co/programs/twelve-data-early-stage-program?utm_source=github&utm_medium=startup-discounts-list"
   },
   {
@@ -1510,7 +1510,7 @@
    "conditions": "Seed stage, less than $1M in funding and less than $1M in lifetime revenue; must not be an existing Typeform customer.",
    "lasts": "75% off for one year, on an annual plan.",
    "ends_on": null,
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "url": "https://startupperks.co/programs/typeform-for-startups?utm_source=github&utm_medium=startup-discounts-list"
   },
   {
@@ -1540,7 +1540,7 @@
    "conditions": null,
    "lasts": "First year only",
    "ends_on": null,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "url": "https://startupperks.co/programs/userback-userback-startup-program?utm_source=github&utm_medium=startup-discounts-list"
   },
   {
@@ -1662,7 +1662,7 @@
    "conditions": "Startups that have raised up to a Series A round via an approved incubator, accelerator or venture capital partner are eligible. The $4 million funding limit is stated only for the 50% price for two years, not for eligibility. ZoomInfo does not publish its list of approved partners or the restrictions it mentions.",
    "lasts": "50% off for the first two years of the subscription.",
    "ends_on": null,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "url": "https://startupperks.co/programs/zoominfo-for-startups?utm_source=github&utm_medium=startup-discounts-list"
   },
   {
@@ -2198,11 +2198,11 @@
   },
   {
    "tool": "Pictory",
-   "saving": "40% off Pro Annual plans",
+   "saving": "20% off Starter, Professional, and Teams (initial payment and renewals)",
    "category": "Marketing & Sales",
-   "has_code": false,
+   "has_code": true,
    "ends_on": null,
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "url": "https://startupperks.co/deals/pictory?utm_source=github&utm_medium=startup-discounts-list"
   },
   {

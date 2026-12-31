@@ -23,20 +23,20 @@ description: "25 discounts on security, legal, payroll and HR for startups in 20
 
 | Company | You pay less | Who can get it | Checked |
 |---|---|---|---|
-| [Aikido Security](https://startupperks.co/programs/aikido-security-aikido-for-startups?utm_source=github&utm_medium=startup-discounts-list) | Up to 30% off | Any startup | Dec 30, 2026 |
-| [Alaris Security](https://startupperks.co/programs/alaris-security-startup-shield?utm_source=github&utm_medium=startup-discounts-list) | 50% off the full Alaris Enterprise Platform for 12 months | Startups backed by an investor or accelerator | Dec 29, 2026 |
-| [Astra Security](https://startupperks.co/programs/astra-security-astra-pentest-for-startups?utm_source=github&utm_medium=startup-discounts-list) | 10% off your first pentest | Any startup | Dec 30, 2026 |
-| [CorpNet](https://startupperks.co/programs/corpnet-corpnet-business-filings?utm_source=github&utm_medium=startup-discounts-list) | Free registered agent service (1st year) in the Deluxe package; 1-year free registered agent service in the Complete package | Any new customer | Dec 30, 2026 |
+| [Aikido Security](https://startupperks.co/programs/aikido-security-aikido-for-startups?utm_source=github&utm_medium=startup-discounts-list) | Up to 30% off | Any startup | Dec 31, 2026 |
+| [Alaris Security](https://startupperks.co/programs/alaris-security-startup-shield?utm_source=github&utm_medium=startup-discounts-list) | 50% off the full Alaris Enterprise Platform for 12 months | Startups backed by an investor or accelerator | Dec 31, 2026 |
+| [Astra Security](https://startupperks.co/programs/astra-security-astra-pentest-for-startups?utm_source=github&utm_medium=startup-discounts-list) | 10% off your first pentest | Any startup | Dec 31, 2026 |
+| [CorpNet](https://startupperks.co/programs/corpnet-corpnet-business-filings?utm_source=github&utm_medium=startup-discounts-list) | Free registered agent service (1st year) in the Deluxe package; 1-year free registered agent service in the Complete package | Any new customer | Dec 31, 2026 |
 | [i-Grow.co](https://startupperks.co/programs/i-grow-teams-for-startups?utm_source=github&utm_medium=startup-discounts-list) | 50% off year one | Any startup | Dec 30, 2026 |
 | [Leapsome](https://startupperks.co/programs/leapsome-leapsome-for-startups?utm_source=github&utm_medium=startup-discounts-list) | 20% off your contract + Leapsome Learning for free + 3-year price guarantee on a 1-year contract | Any startup | Dec 30, 2026 |
 | [LinkedIn](https://startupperks.co/programs/linkedin-job-posting-credit?utm_source=github&utm_medium=startup-discounts-list) | $100 off your first job post<br>Ends Feb 2, 2027 | Any new customer | Dec 29, 2026 |
-| [Nightfall AI](https://startupperks.co/programs/nightfall-ai-nightfall-for-startups?utm_source=github&utm_medium=startup-discounts-list) | 25% off | Startups referred by a partner of the program | Dec 29, 2026 |
+| [Nightfall AI](https://startupperks.co/programs/nightfall-ai-nightfall-for-startups?utm_source=github&utm_medium=startup-discounts-list) | 25% off | Startups referred by a partner of the program | Dec 31, 2026 |
 | [NYLE](https://startupperks.co/programs/nyle-gap-analysis-free-trial?utm_source=github&utm_medium=startup-discounts-list) | $1,000 off a FedRAMP gap analysis | Any new customer | Dec 14, 2026 |
 | [Payboy](https://startupperks.co/programs/payboy-payboy-psg-grant?utm_source=github&utm_medium=startup-discounts-list) | 50% OFF | Any registered company | Oct 1, 2026 |
 | [Recruitly](https://startupperks.co/programs/recruitly-startup-program?utm_source=github&utm_medium=startup-discounts-list) | 75% off Professional and Enterprise for three years | Any startup | Dec 31, 2026 |
-| [Remote](https://startupperks.co/programs/remote-for-startups?utm_source=github&utm_medium=startup-discounts-list) | 15% discount on Remote's service fees for an unlimited number of hires for 12 months | Startups backed by an investor or accelerator | Dec 30, 2026 |
-| [RemotePass](https://startupperks.co/programs/remotepass-remotepass-startup-program?utm_source=github&utm_medium=startup-discounts-list) | 1 Month free then 33% off for 9 months for contractors | Any startup | Dec 30, 2026 |
-| [SafeStack](https://startupperks.co/programs/safestack-startup-discount?utm_source=github&utm_medium=startup-discounts-list) | 50% off our team plan for the first 12 months | Any startup | Dec 30, 2026 |
+| [Remote](https://startupperks.co/programs/remote-for-startups?utm_source=github&utm_medium=startup-discounts-list) | 15% discount on Remote's service fees for an unlimited number of hires for 12 months | Startups backed by an investor or accelerator | Dec 31, 2026 |
+| [RemotePass](https://startupperks.co/programs/remotepass-remotepass-startup-program?utm_source=github&utm_medium=startup-discounts-list) | 1 Month free then 33% off for 9 months for contractors | Any startup | Dec 31, 2026 |
+| [SafeStack](https://startupperks.co/programs/safestack-startup-discount?utm_source=github&utm_medium=startup-discounts-list) | 50% off our team plan for the first 12 months | Any startup | Dec 31, 2026 |
 | [Scytale](https://startupperks.co/programs/scytale-scytale-for-startups?utm_source=github&utm_medium=startup-discounts-list) | 20% off through AWS Activate | AWS Activate members | Dec 28, 2026 |
 | [SSOJet](https://startupperks.co/programs/ssojet-ssojet-startup-program?utm_source=github&utm_medium=startup-discounts-list) | 50% off for 12 months | Any startup | Dec 30, 2026 |
 | [TestGorilla](https://startupperks.co/programs/testgorilla-startup-partner-program?utm_source=github&utm_medium=startup-discounts-list) | Up to 75% off year one | Startups referred by a partner of the program | Dec 29, 2026 |

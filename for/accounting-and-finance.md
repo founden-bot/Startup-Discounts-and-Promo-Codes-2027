@@ -29,7 +29,7 @@ description: "17 discounts on accounting and finance for startups in 2027, from 
 
 | Company | You pay less | Who can get it | Checked |
 |---|---|---|---|
-| [Financica](https://startupperks.co/programs/financica-startup-program?utm_source=github&utm_medium=startup-discounts-list) | 80% off the Scale plan for 12 months | Any startup | Dec 30, 2026 |
+| [Financica](https://startupperks.co/programs/financica-startup-program?utm_source=github&utm_medium=startup-discounts-list) | 80% off the Scale plan for 12 months | Any startup | Dec 31, 2026 |
 | [Lenovo](https://startupperks.co/programs/lenovo-pro-first-order-discount?utm_source=github&utm_medium=startup-discounts-list) | $100 off your first order of $1,000 or more | Any new customer | Dec 29, 2026 |
 | [MYOB](https://startupperks.co/programs/myob-launch-discount-and-trial?utm_source=github&utm_medium=startup-discounts-list) | 70% off for the first 12 months | Any new customer | Dec 30, 2026 |
 | [QuickBooks (Intuit)](https://startupperks.co/programs/quickbooks-online-50-off-3-months?utm_source=github&utm_medium=startup-discounts-list) | 50% off for 6 months | Any new customer | Dec 10, 2026 |
