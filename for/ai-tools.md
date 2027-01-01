@@ -27,8 +27,8 @@ description: "14 discounts on AI tools for startups in 2027, from AgentTeams, El
 |---|---|---|---|
 | [Arize AI](https://startupperks.co/programs/arize-ai-arize-for-startups?utm_source=github&utm_medium=startup-discounts-list) | 6 months of Free AX Pro | Any startup | Dec 31, 2026 |
 | [Datalab](https://startupperks.co/programs/datalab-startup-program?utm_source=github&utm_medium=startup-discounts-list) | 33% off pricing for your first year | Any startup | Dec 31, 2026 |
-| [Evidently AI](https://startupperks.co/programs/evidently-ai-startup-program?utm_source=github&utm_medium=startup-discounts-list) | Up to 90% discount for 6 months | Any startup | Dec 31, 2026 |
-| [Helicone](https://startupperks.co/programs/helicone-helicone-startup-discount?utm_source=github&utm_medium=startup-discounts-list) | 50% off first year | Any startup | Dec 31, 2026 |
+| [Evidently AI](https://startupperks.co/programs/evidently-ai-startup-program?utm_source=github&utm_medium=startup-discounts-list) | Up to 90% discount for 6 months | Any startup | Jan 1, 2027 |
+| [Helicone](https://startupperks.co/programs/helicone-helicone-startup-discount?utm_source=github&utm_medium=startup-discounts-list) | 50% off first year | Any startup | Jan 1, 2027 |
 | [SAIHM](https://startupperks.co/programs/saihm-pro-four-months-half-price?utm_source=github&utm_medium=startup-discounts-list) | 50% off for four months<br>Ends Jun 30, 2027 | Any new customer | Dec 28, 2026 |
 | [Supermemory](https://startupperks.co/programs/supermemory-startup-program?utm_source=github&utm_medium=startup-discounts-list) | Scale plan free for three months, including its included usage, plus dedicated support | Any new customer | Dec 31, 2026 |
 | [Weights & Biases](https://startupperks.co/programs/weights-biases-weights-biases-for-startups?utm_source=github&utm_medium=startup-discounts-list) | 50% off the Pro plan for one year | Any startup | Dec 31, 2026 |

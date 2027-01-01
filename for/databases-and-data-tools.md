@@ -19,11 +19,11 @@ description: "8 discounts on databases and data tools for startups in 2027, from
 
 | Company | You pay less | Who can get it | Checked |
 |---|---|---|---|
-| [Apify](https://startupperks.co/programs/apify-for-startups?utm_source=github&utm_medium=startup-discounts-list) | 30% discount on our Scale plan | Any new customer | Dec 31, 2026 |
-| [Convex](https://startupperks.co/programs/convex-for-startups?utm_source=github&utm_medium=startup-discounts-list) | Up to 1 year free of Convex Professional, including no seat fees and 30% off usage-based fees up to $30k | Any startup | Dec 31, 2026 |
-| [MotherDuck](https://startupperks.co/programs/motherduck-startup-program?utm_source=github&utm_medium=startup-discounts-list) | $13,000 in consumption credits plus your $3,000/year platform fee waived; alternatively 50% off | Any startup | Dec 31, 2026 |
+| [Apify](https://startupperks.co/programs/apify-for-startups?utm_source=github&utm_medium=startup-discounts-list) | 30% discount on our Scale plan | Any new customer | Jan 1, 2027 |
+| [Convex](https://startupperks.co/programs/convex-for-startups?utm_source=github&utm_medium=startup-discounts-list) | Up to 1 year free of Convex Professional, including no seat fees and 30% off usage-based fees up to $30k | Any startup | Jan 1, 2027 |
+| [MotherDuck](https://startupperks.co/programs/motherduck-startup-program?utm_source=github&utm_medium=startup-discounts-list) | $13,000 in consumption credits plus your $3,000/year platform fee waived; alternatively 50% off | Any startup | Jan 1, 2027 |
 | [Qdrant](https://startupperks.co/programs/qdrant-for-startups?utm_source=github&utm_medium=startup-discounts-list) | 20% discount on Qdrant Cloud for 12 months | Any startup | Dec 31, 2026 |
-| [ScaleGrid](https://startupperks.co/programs/scalegrid-scalegrid-startup-saver-program?utm_source=github&utm_medium=startup-discounts-list) | Up to 50% off DBaaS plans for 12 months; 50% off medium or larger BYOC plan sizes; 25% off medium or larger Dedicated Hosting plan sizes | Any startup | Dec 31, 2026 |
+| [ScaleGrid](https://startupperks.co/programs/scalegrid-scalegrid-startup-saver-program?utm_source=github&utm_medium=startup-discounts-list) | Up to 50% off DBaaS plans for 12 months; 50% off medium or larger BYOC plan sizes; 25% off medium or larger Dedicated Hosting plan sizes | Any startup | Jan 1, 2027 |
 | [Tinybird](https://startupperks.co/programs/tinybird-startups-program?utm_source=github&utm_medium=startup-discounts-list) | 80% off for 6 months (OSS) | Any new customer | Dec 27, 2026 |
-| [TypeDB](https://startupperks.co/programs/typedb-startup-program?utm_source=github&utm_medium=startup-discounts-list) | 50% off cloud fees, up to $10,000 | Any startup | Dec 31, 2026 |
+| [TypeDB](https://startupperks.co/programs/typedb-startup-program?utm_source=github&utm_medium=startup-discounts-list) | 50% off cloud fees, up to $10,000 | Any startup | Jan 1, 2027 |
 
