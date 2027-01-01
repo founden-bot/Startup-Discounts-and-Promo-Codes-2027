@@ -1,11 +1,11 @@
 ---
 title: "Discounts and promo codes for accounting and finance, 2027"
-description: "17 discounts on accounting and finance for startups in 2027, from Clemta, DocSend, doola, Firstbase and others."
+description: "16 discounts on accounting and finance for startups in 2027, from Clemta, doola, Firstbase, FreshBooks and others."
 ---
 
 # Discounts and promo codes for accounting and finance, 2027
 
-**17 discounts that hold now. Updated Dec 31, 2026.**
+**16 discounts that hold now. Updated Jan 1, 2027.**
 
 [All discounts and codes](../README.md)
 
@@ -14,7 +14,6 @@ description: "17 discounts on accounting and finance for startups in 2027, from 
 | Tool | You pay less | What it is | Until | Checked |
 |---|---|---|---|---|
 | [Clemta](https://startupperks.co/deals/clemta?utm_source=github&utm_medium=startup-discounts-list) | 10% off US company formation plans<br>With a code: it is on the page | Clemta forms and runs US companies for founders anywhere, remotely: formation with an EIN. | No end date stated | Dec 21, 2026 |
-| [DocSend](https://startupperks.co/deals/docsend?utm_source=github&utm_medium=startup-discounts-list) | 1 month free on a new annual plan<br>With a code: it is on the page | DocSend is Dropbox's tool for sharing pitch decks and data rooms with view analytics. | Dec 31, 2026 | Dec 28, 2026 |
 | [doola](https://startupperks.co/deals/doola?utm_source=github&utm_medium=startup-discounts-list) | 10% off your first US LLC or C-Corp formation purchase<br>With a code: it is on the page | doola forms a US LLC or C-Corp for founders in any country, with no US residency or SSN needed, and runs the bookkeeping. | No end date stated | Dec 26, 2026 |
 | [Firstbase](https://startupperks.co/deals/firstbase?utm_source=github&utm_medium=startup-discounts-list) | Waives the Firstbase Start incorporation service fee<br>With a code: it is on the page | Firstbase forms US companies for founders anywhere. | No end date stated | Dec 26, 2026 |
 | [FreshBooks](https://startupperks.co/deals/freshbooks?utm_source=github&utm_medium=startup-discounts-list) | 80% off for 3 months on accounting plans | FreshBooks is cloud accounting and invoicing software with a 30-day free trial. | No end date stated | Dec 30, 2026 |
@@ -31,8 +30,8 @@ description: "17 discounts on accounting and finance for startups in 2027, from 
 |---|---|---|---|
 | [Financica](https://startupperks.co/programs/financica-startup-program?utm_source=github&utm_medium=startup-discounts-list) | 80% off the Scale plan for 12 months | Any startup | Dec 31, 2026 |
 | [Lenovo](https://startupperks.co/programs/lenovo-pro-first-order-discount?utm_source=github&utm_medium=startup-discounts-list) | $100 off your first order of $1,000 or more | Any new customer | Dec 29, 2026 |
-| [MYOB](https://startupperks.co/programs/myob-launch-discount-and-trial?utm_source=github&utm_medium=startup-discounts-list) | 70% off for the first 12 months | Any new customer | Dec 30, 2026 |
+| [MYOB](https://startupperks.co/programs/myob-launch-discount-and-trial?utm_source=github&utm_medium=startup-discounts-list) | 70% off for the first 12 months | Any new customer | Dec 31, 2026 |
 | [QuickBooks (Intuit)](https://startupperks.co/programs/quickbooks-online-50-off-3-months?utm_source=github&utm_medium=startup-discounts-list) | 50% off for 6 months | Any new customer | Dec 10, 2026 |
-| [SimpleClosure](https://startupperks.co/programs/simpleclosure-simpleclosure-startup-partner-perk?utm_source=github&utm_medium=startup-discounts-list) | 10% off | Any new customer | Dec 30, 2026 |
+| [SimpleClosure](https://startupperks.co/programs/simpleclosure-simpleclosure-startup-partner-perk?utm_source=github&utm_medium=startup-discounts-list) | 10% off | Any new customer | Dec 31, 2026 |
 | [Xero](https://startupperks.co/programs/xero-xero-startup-offer?utm_source=github&utm_medium=startup-discounts-list) | 80% off for 3 months | Any new customer | Dec 30, 2026 |
 

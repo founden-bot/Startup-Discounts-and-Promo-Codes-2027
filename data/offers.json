@@ -1,7 +1,7 @@
 {
  "source": "StartupPerks (https://startupperks.co)",
  "license": "CC BY 4.0",
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "offers": [
   {
    "company": "specgit",
@@ -230,7 +230,7 @@
    "conditions": "Startup discount and open-source free plan are granted on application per Archbee's terms.",
    "lasts": "50% discount for 2 years",
    "ends_on": null,
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "url": "https://startupperks.co/programs/archbee-startup-program-discount-free-plan-for-open-source?utm_source=github&utm_medium=startup-discounts-list"
   },
   {
@@ -320,7 +320,7 @@
    "conditions": "Startups incorporated within the last 3 years, at pre-seed or seed, with under 50 people, not already paying beket.ai customers (Free plan users qualify) and applying from a company-domain email. Registered charities and nonprofits in good standing also qualify. Eligibility is verified, the discount does not stack with other offers and it is granted to one account.",
    "lasts": "First 12 months only; renews at standard annual pricing",
    "ends_on": null,
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "url": "https://startupperks.co/programs/beket-startup-and-nonprofit-pricing?utm_source=github&utm_medium=startup-discounts-list"
   },
   {
@@ -459,7 +459,7 @@
    "conditions": "Datalab lists four conditions: company under 3 years old, less than $15M total funding raised, less than $5M ARR, and document processing core to the product.",
    "lasts": "Twelve months.",
    "ends_on": null,
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "url": "https://startupperks.co/programs/datalab-startup-program?utm_source=github&utm_medium=startup-discounts-list"
   },
   {
@@ -504,7 +504,7 @@
    "conditions": "Must be funded by a VC firm with a DocuSign partnership. Restrictions may apply.",
    "lasts": "Discount applies for two years.",
    "ends_on": null,
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "url": "https://startupperks.co/programs/docusign-for-startups?utm_source=github&utm_medium=startup-discounts-list"
   },
   {
@@ -519,7 +519,7 @@
    "conditions": "New DocSend customers only, annual plans only, one-time use. The discount tier depends on total funding raised (up to $2M, $10M or $20M). DocSend's partner page also lets VCs, accelerators and incubators share a custom sign-up link with their portfolio.",
    "lasts": "The discount lasts one year from purchase.",
    "ends_on": null,
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "url": "https://startupperks.co/programs/dropbox-docsend-startups-program?utm_source=github&utm_medium=startup-discounts-list"
   },
   {
@@ -549,7 +549,7 @@
    "conditions": "Fellow's pages name no stage, funding or team-size conditions; the discount is 'up to' 25%.",
    "lasts": "First year only.",
    "ends_on": null,
-   "checked": "2026-12-30",
+   "checked": "2027-01-01",
    "url": "https://startupperks.co/programs/fellow-startup-program?utm_source=github&utm_medium=startup-discounts-list"
   },
   {
@@ -579,7 +579,7 @@
    "conditions": "The 20% discount on Max and Team is only for accounts that never had a paid plan on Founden (creating a free account keeps the discount until you pick a larger plan, whereas starting on Pro at $9 first ends it). On the $0/month option, 10% is charged on revenue received after refunds, with no monthly cloud credit refills and the Founden badge kept on your site.",
    "lasts": "First 12 months at 20% off, then the plan's list price ($99 or $249 a month); $0/month (10% of revenue) and $19 one-time credit pack also available; cancel anytime.",
    "ends_on": null,
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "url": "https://startupperks.co/programs/founden-members-20-percent-off?utm_source=github&utm_medium=startup-discounts-list"
   },
   {
@@ -609,7 +609,7 @@
    "conditions": "For game studios backed by one of GameAnalytics' partner VCs, before Series B, signed up to GameAnalytics with its SDK integrated.",
    "lasts": "3 months free, then the 50% discount for 12 months; standard pricing after.",
    "ends_on": null,
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "url": "https://startupperks.co/programs/gameanalytics-startup-program?utm_source=github&utm_medium=startup-discounts-list"
   },
   {
@@ -761,7 +761,7 @@
    "conditions": "For a new i-Grow.co Teams organization less than 5 years old with less than $5M raised, on a first annual Team or Growth subscription. Not for the Company plan, monthly billing or extra learner seats, and one redemption per organization. The perk has no free trial; the regular 14-day trial is at list price.",
    "lasts": "One-time discount on year 1; the plan renews at list price ($12,000 or $18,000 a year) from year 2.",
    "ends_on": null,
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "url": "https://startupperks.co/programs/i-grow-teams-for-startups?utm_source=github&utm_medium=startup-discounts-list"
   },
   {
@@ -806,7 +806,7 @@
    "conditions": "Bootstrapped startups or startups funded up to Series B, new to Knowlarity, never given credits by Knowlarity before. Bootstrapped startups must be less than 3 years old. A LinkedIn profile and a company website or web profile are required, and the offer is only applicable on postpaid for voice.",
    "lasts": "Discount is valid for 12 months.",
    "ends_on": null,
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "url": "https://startupperks.co/programs/knowlarity-startup-program?utm_source=github&utm_medium=startup-discounts-list"
   },
   {
@@ -821,7 +821,7 @@
    "conditions": null,
    "lasts": "3 years",
    "ends_on": null,
-   "checked": "2026-12-30",
+   "checked": "2027-01-01",
    "url": "https://startupperks.co/programs/leapsome-leapsome-for-startups?utm_source=github&utm_medium=startup-discounts-list"
   },
   {
@@ -926,7 +926,7 @@
    "conditions": "Apps that make less than $5K a month in revenue. Mirava takes your word on revenue now and says it will check eligibility automatically through connected accounts once store revenue tracking is live.",
    "lasts": "Valid for 12 months from activation, per app.",
    "ends_on": null,
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "url": "https://startupperks.co/programs/mirava-startup-program?utm_source=github&utm_medium=startup-discounts-list"
   },
   {
@@ -943,7 +943,7 @@
    "conditions": null,
    "lasts": "Discount for first 6-12 months",
    "ends_on": null,
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "url": "https://startupperks.co/programs/myob-launch-discount-and-trial?utm_source=github&utm_medium=startup-discounts-list"
   },
   {
@@ -988,7 +988,7 @@
    "conditions": "Octoparse's pricing page does not state who counts as a startup.",
    "lasts": "The discount lasts one year.",
    "ends_on": null,
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "url": "https://startupperks.co/programs/octoparse-for-startups?utm_source=github&utm_medium=startup-discounts-list"
   },
   {
@@ -1053,7 +1053,7 @@
    "conditions": "Fewer than 10 employees; company registered in the EEA or UK; not an existing Payhawk customer.",
    "lasts": "Ongoing",
    "ends_on": null,
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "url": "https://startupperks.co/programs/payhawk-grow-with-payhawk-growth-program?utm_source=github&utm_medium=startup-discounts-list"
   },
   {
@@ -1342,7 +1342,7 @@
    "conditions": "For Stripe Atlas customers; discounts are for new SimpleClosure customers only, one discount per company.",
    "lasts": "One-time",
    "ends_on": null,
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "url": "https://startupperks.co/programs/simpleclosure-simpleclosure-startup-partner-perk?utm_source=github&utm_medium=startup-discounts-list"
   },
   {
@@ -1362,21 +1362,6 @@
    "ends_on": null,
    "checked": "2026-12-31",
    "url": "https://startupperks.co/programs/simplevox-startup-program?utm_source=github&utm_medium=startup-discounts-list"
-  },
-  {
-   "company": "SnapApp",
-   "program": "SnapApp Team & Company Licenses (50% Off)",
-   "offer": "50% off one-time team packs ($39.50-$149.50 once)",
-   "offer_self_funded": null,
-   "who": "Any new customer",
-   "needs_backing": false,
-   "category": "Productivity & SaaS",
-   "countries": [],
-   "conditions": "Half-price rates apply through December 31, 2026. Needs macOS 14 Sonoma or later, Windows 10 or 11, or a browser.",
-   "lasts": "Half-price one-time team and company licenses ($39.50 for 5 people, $69.50 for 10 people, or $149.50 for everyone at your company) end December 31, 2026, with a 30-day refund window and no renewal.",
-   "ends_on": "2026-12-31",
-   "checked": "2026-12-30",
-   "url": "https://startupperks.co/programs/snapapp-team-licenses-half-price?utm_source=github&utm_medium=startup-discounts-list"
   },
   {
    "company": "Squarespace",
@@ -1405,7 +1390,7 @@
    "conditions": null,
    "lasts": "12 months",
    "ends_on": null,
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "url": "https://startupperks.co/programs/ssojet-ssojet-startup-program?utm_source=github&utm_medium=startup-discounts-list"
   },
   {
@@ -1420,7 +1405,7 @@
    "conditions": "Must have raised no more than $10M in equity, have fewer than 50 employees, be associated with an approved startup partner, and be a new Superhuman Mail customer. The program terms define new as a company that has not previously had a paid subscription to Superhuman Mail.",
    "lasts": "One free year on the Business plan.",
    "ends_on": null,
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "url": "https://startupperks.co/programs/superhuman-for-startups?utm_source=github&utm_medium=startup-discounts-list"
   },
   {
@@ -1435,7 +1420,7 @@
    "conditions": null,
    "lasts": "Three months of the Scale plan, by application.",
    "ends_on": null,
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "url": "https://startupperks.co/programs/supermemory-startup-program?utm_source=github&utm_medium=startup-discounts-list"
   },
   {
@@ -1570,7 +1555,7 @@
    "conditions": "New W&B customers only; the Pro plan is for early-stage teams with fewer than 50 employees, and larger teams must move to Enterprise. Limited-time offer presented on W&B's Microsoft for Startups Founders Hub page.",
    "lasts": "One year at 50% off; limited-time offer",
    "ends_on": null,
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "url": "https://startupperks.co/programs/weights-biases-weights-biases-for-startups?utm_source=github&utm_medium=startup-discounts-list"
   },
   {
@@ -1632,7 +1617,7 @@
    "conditions": "Twenty-five or fewer full-time employees; Pre-seed, Seed or Series A funding, or bootstrapped and under three years old; a company-domain email. The program requires an annual subscription commitment, and Zencoder reviews applications at its discretion. Enterprise customers, agencies, previous participants and applicants in sanctioned countries are excluded.",
    "lasts": "Three years from the first paid subscription, stepping down 40%, 30%, 20%.",
    "ends_on": null,
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "url": "https://startupperks.co/programs/zencoder-startup-program?utm_source=github&utm_medium=startup-discounts-list"
   },
   {
@@ -1647,7 +1632,7 @@
    "conditions": "Conditions apply; terms are confirmed when you apply.",
    "lasts": "While eligible",
    "ends_on": null,
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "url": "https://startupperks.co/programs/zeropath-zeropath-for-startups?utm_source=github&utm_medium=startup-discounts-list"
   },
   {
@@ -1783,15 +1768,6 @@
    "url": "https://startupperks.co/deals/clickup?utm_source=github&utm_medium=startup-discounts-list"
   },
   {
-   "tool": "Close CRM",
-   "saving": "20% off year one on annual plans for new accounts through a partner",
-   "category": "Marketing & Sales",
-   "has_code": true,
-   "ends_on": "2026-12-31",
-   "checked": "2026-12-30",
-   "url": "https://startupperks.co/deals/close?utm_source=github&utm_medium=startup-discounts-list"
-  },
-  {
    "tool": "Context.dev",
    "saving": "25% off for 6 months",
    "category": "Developer Tools",
@@ -1835,15 +1811,6 @@
    "ends_on": null,
    "checked": "2026-12-30",
    "url": "https://startupperks.co/deals/distribb?utm_source=github&utm_medium=startup-discounts-list"
-  },
-  {
-   "tool": "DocSend",
-   "saving": "1 month free on a new annual plan",
-   "category": "Finance & Ops",
-   "has_code": true,
-   "ends_on": "2026-12-31",
-   "checked": "2026-12-28",
-   "url": "https://startupperks.co/deals/docsend?utm_source=github&utm_medium=startup-discounts-list"
   },
   {
    "tool": "doola",
@@ -1963,15 +1930,6 @@
    "url": "https://startupperks.co/deals/helprange?utm_source=github&utm_medium=startup-discounts-list"
   },
   {
-   "tool": "Homesage.ai",
-   "saving": "25% off all plans",
-   "category": "Databases & Data",
-   "has_code": true,
-   "ends_on": "2026-12-31",
-   "checked": "2026-12-27",
-   "url": "https://startupperks.co/deals/homesage-ai?utm_source=github&utm_medium=startup-discounts-list"
-  },
-  {
    "tool": "IDrive Inc.",
    "saving": "30% off the first year (or 50% off first year on a 2-year plan)",
    "category": "Cloud & Infrastructure",
@@ -1988,24 +1946,6 @@
    "ends_on": null,
    "checked": "2026-12-30",
    "url": "https://startupperks.co/deals/intercom?utm_source=github&utm_medium=startup-discounts-list"
-  },
-  {
-   "tool": "Jobber",
-   "saving": "New customers get 40% off the first 2 months on a one-year contract billed monthly",
-   "category": "Productivity & SaaS",
-   "has_code": false,
-   "ends_on": "2026-12-31",
-   "checked": "2026-12-27",
-   "url": "https://startupperks.co/deals/jobber?utm_source=github&utm_medium=startup-discounts-list"
-  },
-  {
-   "tool": "Jotform",
-   "saving": "Up to 60% off monthly rates on annual upgrades",
-   "category": "Productivity & SaaS",
-   "has_code": false,
-   "ends_on": "2026-12-31",
-   "checked": "2026-12-30",
-   "url": "https://startupperks.co/deals/jotform?utm_source=github&utm_medium=startup-discounts-list"
   },
   {
    "tool": "Kick",
@@ -2087,15 +2027,6 @@
    "ends_on": null,
    "checked": "2026-12-29",
    "url": "https://startupperks.co/deals/mission-inbox?utm_source=github&utm_medium=startup-discounts-list"
-  },
-  {
-   "tool": "Nextiva",
-   "saving": "First 3 months of NEXT free, including XBert AI",
-   "category": "Productivity & SaaS",
-   "has_code": false,
-   "ends_on": "2026-12-31",
-   "checked": "2026-12-30",
-   "url": "https://startupperks.co/deals/nextiva?utm_source=github&utm_medium=startup-discounts-list"
   },
   {
    "tool": "Nouswise",
@@ -2251,24 +2182,6 @@
    "url": "https://startupperks.co/deals/sanebox?utm_source=github&utm_medium=startup-discounts-list"
   },
   {
-   "tool": "ScrapeAtlas",
-   "saving": "31% off every credit pack",
-   "category": "Databases & Data",
-   "has_code": false,
-   "ends_on": "2026-12-31",
-   "checked": "2026-12-27",
-   "url": "https://startupperks.co/deals/scrapeatlas?utm_source=github&utm_medium=startup-discounts-list"
-  },
-  {
-   "tool": "Sender",
-   "saving": "New users get 40% off Pro for 24 months or 30% off annual plans",
-   "category": "Marketing & Sales",
-   "has_code": false,
-   "ends_on": "2026-12-31",
-   "checked": "2026-12-27",
-   "url": "https://startupperks.co/deals/sender?utm_source=github&utm_medium=startup-discounts-list"
-  },
-  {
    "tool": "SendPulse",
    "saving": "$20 toward any plan for new SendPulse users",
    "category": "Marketing & Sales",
@@ -2276,15 +2189,6 @@
    "ends_on": null,
    "checked": "2026-12-30",
    "url": "https://startupperks.co/deals/sendpulse?utm_source=github&utm_medium=startup-discounts-list"
-  },
-  {
-   "tool": "SEOSpace",
-   "saving": "$30 a month off Orbit for 3 months",
-   "category": "Marketing & Sales",
-   "has_code": true,
-   "ends_on": "2026-12-31",
-   "checked": "2026-12-27",
-   "url": "https://startupperks.co/deals/seospace?utm_source=github&utm_medium=startup-discounts-list"
   },
   {
    "tool": "shadcn.io",
@@ -2492,15 +2396,6 @@
    "ends_on": "2027-03-16",
    "checked": "2026-12-21",
    "url": "https://startupperks.co/deals/zerobounce?utm_source=github&utm_medium=startup-discounts-list"
-  },
-  {
-   "tool": "Zyte API",
-   "saving": "$25 extra credit",
-   "category": "Developer Tools",
-   "has_code": true,
-   "ends_on": "2026-12-31",
-   "checked": "2026-12-27",
-   "url": "https://startupperks.co/deals/zyte?utm_source=github&utm_medium=startup-discounts-list"
   }
  ]
 }

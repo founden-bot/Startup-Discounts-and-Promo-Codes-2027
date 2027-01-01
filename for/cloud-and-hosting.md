@@ -5,7 +5,7 @@ description: "6 discounts on cloud and hosting for startups in 2027, from IDrive
 
 # Discounts and promo codes for cloud and hosting, 2027
 
-**6 discounts that hold now. Updated Dec 31, 2026.**
+**6 discounts that hold now. Updated Jan 1, 2027.**
 
 [All discounts and codes](../README.md)
 
