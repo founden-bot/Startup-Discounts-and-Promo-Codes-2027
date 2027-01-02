@@ -5,7 +5,7 @@ description: "16 discounts on accounting and finance for startups in 2027, from 
 
 # Discounts and promo codes for accounting and finance, 2027
 
-**16 discounts that hold now. Updated Jan 1, 2027.**
+**16 discounts that hold now. Updated Jan 2, 2027.**
 
 [All discounts and codes](../README.md)
 
@@ -30,8 +30,8 @@ description: "16 discounts on accounting and finance for startups in 2027, from 
 |---|---|---|---|
 | [Financica](https://startupperks.co/programs/financica-startup-program?utm_source=github&utm_medium=startup-discounts-list) | 80% off the Scale plan for 12 months | Any startup | Jan 1, 2027 |
 | [Lenovo](https://startupperks.co/programs/lenovo-pro-first-order-discount?utm_source=github&utm_medium=startup-discounts-list) | $100 off your first order of $1,000 or more | Any new customer | Dec 29, 2026 |
-| [MYOB](https://startupperks.co/programs/myob-launch-discount-and-trial?utm_source=github&utm_medium=startup-discounts-list) | 70% off for the first 12 months | Any new customer | Dec 31, 2026 |
+| [MYOB](https://startupperks.co/programs/myob-launch-discount-and-trial?utm_source=github&utm_medium=startup-discounts-list) | 70% off for the first 12 months | Any new customer | Jan 1, 2027 |
 | [QuickBooks (Intuit)](https://startupperks.co/programs/quickbooks-online-50-off-3-months?utm_source=github&utm_medium=startup-discounts-list) | 50% off for 6 months | Any new customer | Dec 10, 2026 |
-| [SimpleClosure](https://startupperks.co/programs/simpleclosure-simpleclosure-startup-partner-perk?utm_source=github&utm_medium=startup-discounts-list) | 10% off | Any new customer | Dec 31, 2026 |
+| [SimpleClosure](https://startupperks.co/programs/simpleclosure-simpleclosure-startup-partner-perk?utm_source=github&utm_medium=startup-discounts-list) | 10% off | Any new customer | Jan 2, 2027 |
 | [Xero](https://startupperks.co/programs/xero-xero-startup-offer?utm_source=github&utm_medium=startup-discounts-list) | 80% off for 3 months | Any new customer | Dec 30, 2026 |
 
